@@ -108,22 +108,3 @@ gerar respostas contextualizadas a partir de fontes confiáveis
 
 facilitar o aprendizado e a pesquisa sobre o tema
 
-🚀 Possíveis Expansões
-
-O projeto pode ser ampliado com:
-
-inclusão de roteiros e entrevistas de cineastas
-
-análise de novos diretores e produções contemporâneas
-
-estudo de representatividade e diversidade no cinema brasileiro
-
-integração com dados de festivais internacionais e premiações
-
-Se quiser, também posso:
-
-transformar isso em um README mais profissional para GitHub,
-
-adicionar estrutura com badges, sumário e seções técnicas, ou
-
-incluir exemplos de prompts usados no NotebookLM.
